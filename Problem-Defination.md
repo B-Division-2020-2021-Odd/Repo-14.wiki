@@ -10,7 +10,7 @@
 |2|Machine should work automatically or mannually|Machine should work automatic|objective|
 |3|How much rangoli it should hold|Atleast 500g|Constraint|
 |4|Machine should be fixed or portable|It should be portable|objective|
-|5|How many hours machine have work|minimum 2 to 3 hours|constraint|
+|5|How many hours machine have to work|minimum 2 to 3 hours|constraint|
 |6|In what budget it should be made|within 4,000|constraint|
 |7|How many pattern of design it should have|has many it can|function|
 |8|what should be the wieght of the machine|less than 3kg|constraint|
