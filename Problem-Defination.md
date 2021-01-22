@@ -25,3 +25,25 @@
 |3|budget|within 4,000|
 |4|material to be used|must be light weight|
 
+## 1.3 Identify client's objectives.
+|sl.no|Objectives|
+|-----|----------|
+|1|The machine should be automatic|
+|2|The machine should be portable|
+|3|the machine have to read given design|
+## Problem definition version1.1
+|Rangoli bot should work automatic & to be easily portable which should be able read a given design.|
+|---------------------------------------------------------------------------------------------------| 
+## 1.4 Identify constraints
+1. Machine should be less weight.
+1. size of machine should be small.
+1. machine have to work mimimum 3hours.
+1. machine should able to hold 500g rangoli.
+## Problem definition version1.2
+A rangoli bot should work automatic & portable,which should be able read a given design
+Machine should be less weight,size must be small,have to work minimum 2 to 3hours & 
+it should able to hold 500g rangoli.
+
+
+
+
