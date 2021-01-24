@@ -43,7 +43,13 @@
 A rangoli bot should work automatic & portable,which should be able read a given design
 Machine should be less weight,size must be small,have to work minimum 2 to 3hours & 
 it should able to hold 500g rangoli.
-
+## 1.3 Establish functions
+1. pattern of designs.
+1. should work proper & attractive.
+## problem definition version 1.3
+Automatic rangoli bot should work automatic & portable which able to do accurate design.the machine must be less weight & not 
+exceed more than 4 cubic feet and must contains minimum 500g of rangoli.it should be not exceeds more than 4,000
+rupees & works proper & works proper & attractive.
 
 
 
