@@ -7,6 +7,8 @@ ESTABLISH FUNCTION
  6.refill the Rangoli in the bot
 
 FUNCTION TREE
+![](Uploading 20210127_101832.jpg…]())
+
 
                                            Rangoli bot
 
