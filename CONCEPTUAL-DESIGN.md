@@ -12,19 +12,9 @@ FUNCTION TREE!
 ![functional tree](https://user-images.githubusercontent.com/77371384/106362315-1b322b80-6348-11eb-8f5d-c7e03de4c004.png)
 
 
-                                           Rangoli bot
+                                          
 
-Handle Rangoli                               Read pattern                                                 Indicator
- store the Rangoli                         sense the Rangoli Colour                                        Machine on and off    
-drop the Rangoli                             Arrange the colour in given pattern                           It indicate remaining Rangoli in slot
-                                             Draw a given design                                           It indicate to refill the Rangoli
 
-FUNCTIONAL CLUSTER
-                                                 Rangoli bot
-Handle Rangoli                               Read pattern                                                 Indicator
- store the Rangoli                         sense the Rangoli Colour                                        Machine on and off    
-drop the Rangoli                             Arrange the colour in given pattern                           It indicate remaining Rangoli in slot
-                                             Draw a given design                                           It indicate to refill the Rangoli
 
 SUBSYSTEM IDENTIFIED
 1.Handle Rangoli
