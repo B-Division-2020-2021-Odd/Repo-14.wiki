@@ -6,7 +6,9 @@
 5.It dispose the remaining Rangoli in a given slot
  6.refill the Rangoli in the bot
 
-FUNCTION TREe
+FUNCTION TREE!
+(https://user-images.githubusercontent.com/77371384/106362423-be834080-6348-11eb-9725-ae3399c52cbe.png)
+
 ![functional tree](https://user-images.githubusercontent.com/77371384/106362315-1b322b80-6348-11eb-8f5d-c7e03de4c004.png)
 
 
