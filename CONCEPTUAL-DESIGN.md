@@ -1,4 +1,4 @@
-ESTABLISH FUNCTION
+
  1. It holds the Rangoli
  2. It measures the quantity of Rangoli
  3. Read the given pattern
@@ -6,8 +6,8 @@ ESTABLISH FUNCTION
 5.It dispose the remaining Rangoli in a given slot
  6.refill the Rangoli in the bot
 
-FUNCTION TREE
-![](Uploading 20210127_101832.jpg…]())
+FUNCTION TREe
+![functional tree](https://user-images.githubusercontent.com/77371384/106362315-1b322b80-6348-11eb-8f5d-c7e03de4c004.png)
 
 
                                            Rangoli bot
