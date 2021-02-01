@@ -16,7 +16,7 @@
 |8|what should be the wieght of the machine|less than 3kg|constraint|
 |9|What should be dimension of machine|it should be small|constraint|
 |10|It should use muilt-colour or single-colour|single-colour|constirant|
-|11|What other feather do you need|it should indicate completion each rangoli|function|
+|11|What other feature do you need|it should indicate completion each rangoli|function|
 |12|what is time complete one rangoli|10min for one rangoli|objective|
 
 ### obtain the information through basic survey 
