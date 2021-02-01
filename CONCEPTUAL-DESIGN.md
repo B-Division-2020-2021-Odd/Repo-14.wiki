@@ -3,7 +3,7 @@
  2. It measures the quantity of Rangoli
  3. Read the given pattern
  4. It starts to drop the Rangoli in a given pattern
-5.It dispose the remaining Rangoli in a given slot
+ 5.It dispose the remaining Rangoli in a given slot
  6.refill the Rangoli in the bot
 
 FUNCTION TREE!
