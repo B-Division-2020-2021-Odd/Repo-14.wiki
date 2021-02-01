@@ -16,6 +16,7 @@
 |8|what should be the wieght of the machine|less than 3kg|constraint|
 |9|What should be dimension of machine|it should be small|constraint|
 
+
 ### obtain the information through basic survey 
 ### and customer interaction and arrive at requirements.
 |sl.no|observation and from lit.survey|Requirements|
