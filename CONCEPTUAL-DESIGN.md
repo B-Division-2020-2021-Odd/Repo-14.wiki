@@ -19,6 +19,9 @@ FUNCTION TREE!
 
 
 SUBSYSTEM IDENTIFIED
+
 1.Handle Rangoli
+
 2.Read pattern
+
 3.Indicator
