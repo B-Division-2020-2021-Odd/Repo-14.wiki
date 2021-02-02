@@ -9,7 +9,7 @@
  6.refill the Rangoli in the bot
 
 FUNCTION TREE!
-![Functional Tree](https://user-images.githubusercontent.com/77371384/106362423-be834080-6348-11eb-9725-ae3399c52cbe.png)
+![Functional Tree](![Screenshot (15)](https://user-images.githubusercontent.com/77371384/106641062-cd6a2d00-65ac-11eb-8106-959ffc1faca1.png))
 
 ![functional tree](https://user-images.githubusercontent.com/77371384/106362315-1b322b80-6348-11eb-8f5d-c7e03de4c004.png)
 
