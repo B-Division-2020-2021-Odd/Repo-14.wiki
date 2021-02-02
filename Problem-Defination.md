@@ -35,26 +35,24 @@
 |2|The machine should be portable|
 |3|the machine has to read the given design|
 |4|10min to complete one rangoli|
+|5|patterns of design|
 ## Problem definition version1.1
 |Rangoli bot should work automatic & to be easily portable which should be able read a given design.|
 |---------------------------------------------------------------------------------------------------| 
 ## 1.4 Identify constraints
-1.  Machine should be less weight.
-1.  size of machine should be small.
-1.  machine have to work mimimum 2hours.
-1.  machine should able to hold 100g rangoli.
-1.  It should design in single colour.
+1.  Machine should be less than 1.5kg weight.
+2.  size of machine should be 1*2*2*metre.
+3.  machine have to work mimimum 2hours.
+4.  machine should able to hold 100g rangoli.
 
 ## Problem definition version1.2
 A rangoli bot should work automatic & portable,which should be able read a given design
 Machine should be less weight,size must be small,have to work minimum 1 to 2hours & 
 it should able to hold 100g rangoli.
 ## 1.3 Establish functions
-1.  pattern of designs.
-1.  should work proper & attractive.
-1.  Indicate after the completion of rangoli.
-1.  It should be accurate.
-1.  single colour design.
+
+2. 
+3.  Indicate after the completion of rangoli
 
 ## problem definition version 1.3
 Automatic rangoli bot should work automatic & portable which able to do accurate design.the machine must be less weight & not 
