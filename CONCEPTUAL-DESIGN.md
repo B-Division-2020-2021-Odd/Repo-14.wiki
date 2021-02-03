@@ -28,4 +28,5 @@ SUBSYSTEM IDENTIFIED
 3.Indicator
 
 MORPHOLOGICAL
-(https://user-images.githubusercontent.com/77371384/106639090-985cdb00-65aa-11eb-81f8-37662ed59796.png))
+
+![morphological chart](![Screenshot (17)](https://user-images.githubusercontent.com/77371384/106697053-05e92580-6604-11eb-851c-1ee3d5b3eddd.png))
