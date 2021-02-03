@@ -50,8 +50,8 @@ A rangoli bot should work automatic & portable,which should be able read a given
 Machine should be less weight,size must be small,have to work minimum 1 to 2hours & 
 it should able to hold 100g rangoli.
 ## 1.3 Establish functions
-
-2. 
+1.it should dispense the rangoli
+2. it should accept the commands
 3.  Indicate after the completion of rangoli
 
 ## problem definition version 1.3
