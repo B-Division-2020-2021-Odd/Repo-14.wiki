@@ -41,7 +41,7 @@
 |---------------------------------------------------------------------------------------------------| 
 ## 1.4 Identify constraints
 1.  Machine should be less than 1.5kg weight.
-2.  size of machine should be 1*2*2 sq metre
+2.  size of machine should be 1* 2* 2 sq metre
 3.  machine have to work mimimum 2hours.
 4.  machine should able to hold 100g rangoli.
 
