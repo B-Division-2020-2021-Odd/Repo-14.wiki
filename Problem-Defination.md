@@ -53,7 +53,7 @@ it should able to hold 100g rangoli.
 
 ## 1.3 Establish functions
 
-1.it should dispense the rangoli
+ 1.it should dispense the rangoli
 
 2. it should accept the commands
 
