@@ -46,15 +46,21 @@
 4.  machine should able to hold 100g rangoli.
 
 ## Problem definition version1.2
+
 A rangoli bot should work automatic & portable,which should be able read a given design
 Machine should be less weight,size must be small,have to work minimum 1 to 2hours & 
 it should able to hold 100g rangoli.
+
 ## 1.3 Establish functions
+
 1.it should dispense the rangoli
+
 2. it should accept the commands
+
 3.  Indicate after the completion of rangoli
 
 ## problem definition version 1.3
+
 Automatic rangoli bot should work automatic & portable which able to do accurate design.the machine must be less weight & not 
 exceed more than 4 cubic feet and must contains minimum 100g of rangoli.it should be not exceeds more than 4,000
 rupees, works proper & attractive.
